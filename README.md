@@ -21,6 +21,9 @@ My name is Mustafa! I'm studying computer science at the University of Kentucky.
   * *What it does:* End-to-end encrypted messaging platform featuring RSA-2048 key exchange, AES-256-GCM message encryption, real-time file sharing, and $O(1)$ client memory cursor-based pagination.
 
 ---
+### 🏫 Currently Learning
+
+* Amazon Web Services
 
 ### 📫 Connect With Me
 * **LinkedIn:** [linkedin.com/in/akhtarma](https://Linkedin.com/in/akhtarma/)
