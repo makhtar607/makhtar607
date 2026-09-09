@@ -12,7 +12,7 @@ My name is Mustafa! I'm studying computer science at the University of Kentucky.
 
 ### 💻 Featured Projects
 
-* **[Machine Learning Network Traffic Classifier](https://github.com/makhtar607)**
+* **[Machine Learning Network Traffic Classifier](https://github.com/makhtar607/ML-Network-Traffic-Classifier)**
   * *Tech:* Python, TypeScript, React, PyTorch, FastAPI, Docker, Polars
   * *What it does:* Full-stack real-time network intrusion detection system streaming live traffic classifications via WebSockets, powered by a custom 1D ConvNeXt CNN and an event-driven Kafka-to-Redis inference pipeline.
 
