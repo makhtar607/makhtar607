@@ -23,5 +23,5 @@ My name is Mustafa! I'm studying computer science at the University of Kentucky.
 ---
 
 ### 📫 Connect With Me
-* **LinkedIn:** [linkedin.com/in/akhtarma](https://Linkedin.com/in/akhtarma/)[cite: 1]
-* **Email:** makhtar0607@outlook.com[cite: 1]
+* **LinkedIn:** [linkedin.com/in/akhtarma](https://Linkedin.com/in/akhtarma/)
+* **Email:** makhtar0607@outlook.com
