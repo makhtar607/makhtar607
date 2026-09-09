@@ -16,7 +16,7 @@ My name is Mustafa! I'm studying computer science at the University of Kentucky.
   * *Tech:* Python, TypeScript, React, PyTorch, FastAPI, Docker, Polars
   * *What it does:* Full-stack real-time network intrusion detection system streaming live traffic classifications via WebSockets, powered by a custom 1D ConvNeXt CNN and an event-driven Kafka-to-Redis inference pipeline.
 
-* **[Full-Stack Real-Time Messaging Application](https://github.com/makhtar607)**
+* **[Full-Stack Real-Time Messaging Application](https://github.com/makhtar607/Messaging-App)**
   * *Tech:* React, Node.js/Express, MongoDB, Socket.io, AWS S3, TypeScript
   * *What it does:* End-to-end encrypted messaging platform featuring RSA-2048 key exchange, AES-256-GCM message encryption, real-time file sharing, and $O(1)$ client memory cursor-based pagination.
 
