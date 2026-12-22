@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-I'm Mustafa, a Computer Science student at the University of Kentucky (minors in Economics and Mathematics), graduating May 2027. I build backend systems and AI infrastructure, and I'm open to new-grad Software Engineering and AI Engineering roles.
+I'm Mustafa, a Computer Science student at the University of Kentucky (minors in Economics and Mathematics), with AI Certificate graduating May 2027. I build backend systems and AI infrastructure, and I'm open to new-grad Software Engineering and AI Engineering roles.
 
 ---
 
