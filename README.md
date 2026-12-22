@@ -1,30 +1,39 @@
 ### Hi there 👋
 
-My name is Mustafa! I'm studying computer science at the University of Kentucky. I like building full stack applications focused on learning backend architecture.
+I'm Mustafa, a Computer Science student at the University of Kentucky (minors in Economics and Mathematics), graduating May 2027. I build backend systems and AI infrastructure, and I'm open to new-grad Software Engineering and AI Engineering roles.
 
 ---
 
 ### 🚀 Tech Stack
-* **Languages:** Python, JavaScript, C++, TypeScript, R
-* **Frameworks & Libraries:** React.js, Node.js, FastAPI, PyTorch, TensorFlow, Express.js
-* **Databases & Storage:** MongoDB, Redis, SQLite, AWS S3
-* **Tools & Infrastructure:** Docker, Kafka, Git, GitHub, scikit-learn, Pandas, Polars, AWS
+* **Languages:** Python, SQL, TypeScript, JavaScript, C++, R
+* **Backend & Frameworks:** FastAPI, Node.js, Express.js, Next.js, React
+* **AI & ML:** LLM APIs (OpenAI-compatible), PyTorch, TensorFlow, scikit-learn, Pandas, Polars
+* **Databases & Storage:** PostgreSQL (Supabase), Redis, MongoDB, SQLite, AWS S3
+* **DevOps & Testing:** Docker, Apache Kafka, GitHub Actions (CI/CD), pytest, Vitest, Playwright, Git, AWS
+
+---
 
 ### 💻 Featured Projects
 
-* **[Machine Learning Network Traffic Classifier](https://github.com/makhtar607/ML-Network-Traffic-Classifier)**
-  * *Tech:* Python, TypeScript, React, PyTorch, FastAPI, Docker, Polars
-  * *What it does:* Full-stack real-time network intrusion detection system streaming live traffic classifications via WebSockets, powered by a custom 1D ConvNeXt CNN and an event-driven Kafka-to-Redis inference pipeline.
+* **[LLM Gateway](https://github.com/makhtar607/LLM-Gateway)** *(in progress)*
+  * *Tech:* Python, FastAPI, Redis, Docker, pytest, GitHub Actions
+  * *What it does:* A single OpenAI-compatible API that every LLM request goes through. It fails over between providers (Gemini, OpenRouter, Groq), and adds per-user rate limiting, team budgets, cost tracking, caching and smart routing to cheaper models.
+  * *How it's built:* Feature branches, PR reviews and protected-branch CI, with provider calls mocked in tests so they run free and offline.
 
-* **[Full-Stack Real-Time Messaging Application](https://github.com/makhtar607/Messaging-App)**
-  * *Tech:* React, Node.js/Express, MongoDB, Socket.io, AWS S3, TypeScript
-  * *What it does:* End-to-end encrypted messaging platform featuring RSA-2048 key exchange, AES-256-GCM message encryption, real-time file sharing, and $O(1)$ client memory cursor-based pagination.
+* **[Machine Learning Network Traffic Classifier](https://github.com/makhtar607/ML-Network-Traffic-Classifier)**
+  * *Tech:* Python, PyTorch, FastAPI, Kafka, Redis, Docker, Polars, TypeScript, React
+  * *What it does:* Real-time network intrusion detection across 15 attack categories, using a custom 1D ConvNeXt CNN and an event-driven Kafka → Redis → WebSockets pipeline that streams live predictions to a dashboard.
+
+* **[End-to-End Encrypted Messaging App](https://github.com/makhtar607/Messaging-App)**
+  * *Tech:* TypeScript, React, Node.js/Express, MongoDB, Socket.io, AWS S3
+  * *What it does:* Real-time messaging with RSA-2048 key exchange, AES-256-GCM message encryption, file sharing, and cursor-based pagination for long chat histories.
 
 ---
-### 🏫 Currently Learning
 
-* Amazon Web Services
+### 🌱 Currently Learning
+* LLM infrastructure: failover, rate limiting, observability (Prometheus)
+* AWS
 
 ### 📫 Connect With Me
-* **LinkedIn:** [linkedin.com/in/akhtarma](https://Linkedin.com/in/akhtarma/)
+* **LinkedIn:** [linkedin.com/in/akhtarma](https://linkedin.com/in/akhtarma/)
 * **Email:** makhtar0607@outlook.com
